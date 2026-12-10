@@ -31,6 +31,8 @@ export const pt: Dictionary = {
     live: "live",
     atlasStatus: "por convite",
     atlasNote: "na cloud · servidor mcp só de leitura para agentes de ia",
+    wingmanStatus: "em desenvolvimento",
+    wingmanNote: "memória por pessoa · aprende com cada resultado",
   },
   glance: {
     label: "Em resumo",
@@ -66,6 +68,17 @@ export const pt: Dictionary = {
       mockupLabel: "Uma conversa em que um agente de IA responde a uma pergunta sobre IVA através do servidor MCP do Atlas",
       question: "Quanto IVA devemos este trimestre, e há despesas duplicadas?",
       answer: "Respondido a partir da sua própria contabilidade — só leitura, nada alterado.",
+    },
+    wingman: {
+      meta: "Telegram · agente de IA · em desenvolvimento",
+      tagline: "Um coach de encontros que se lembra de tudo, e aprende o que resulta.",
+      body: "Um coach de IA com quem fala como com um bom amigo. Reencaminhe uma mensagem ou envie uma captura de ecrã: sabe de quem está a falar, lembra-se de tudo sobre cada pessoa e sugere a próxima mensagem com a sua voz — ou diz-lhe para esperar. Avalie cada jogada com um toque, e os conselhos melhoram a cada resultado.",
+      chips: ["Bot de Telegram", "Claude · GPT · Gemini", "Memória em Postgres + pgvector", "Aprende com os resultados"],
+      cta: "Saber mais sobre o Wingman →",
+      mockupLabel: "Uma conversa no Telegram em que o Wingman sugere uma resposta e pergunta como correu",
+      question: "A Ana respondeu \"haha sim\" passados dois dias. E agora?",
+      answer: "Mantenha a leveza e retome o plano da escalada: \"então, sábado continua de pé?\"",
+      rate: "Como correu?",
     },
   },
   trainingTeaser: {

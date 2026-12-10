@@ -1,6 +1,6 @@
 import type { Dictionary } from "@/lib/i18n";
 import { site } from "@/lib/site";
-import { AtlasIcon, TelltaleIcon } from "./icons";
+import { AtlasIcon, TelltaleIcon, WingmanIcon } from "./icons";
 import { Button, Chips, Copy, Eyebrow } from "./ui";
 import styles from "./Work.module.css";
 
@@ -45,6 +45,20 @@ export function Work({ t }: { t: Dictionary["work"] }) {
             </Button>
           }
           mockup={<AtlasMockup t={t.atlas} />}
+        />
+        <CaseStudy
+          icon={<WingmanIcon />}
+          name="Wingman"
+          meta={t.wingman.meta}
+          tagline={t.wingman.tagline}
+          body={t.wingman.body}
+          chips={t.wingman.chips}
+          actions={
+            <Button href="#contact" variant="text">
+              {t.wingman.cta}
+            </Button>
+          }
+          mockup={<WingmanMockup t={t.wingman} />}
         />
       </div>
     </section>
@@ -150,6 +164,35 @@ function AtlasMockup({ t }: { t: Dictionary["work"]["atlas"] }) {
       </div>
       <div className={styles.answer} aria-hidden="true">
         {t.answer}
+      </div>
+    </div>
+  );
+}
+
+function WingmanMockup({ t }: { t: Dictionary["work"]["wingman"] }) {
+  return (
+    <div className={`${styles.mockup} ${styles.mockupWingman}`} role="img" aria-label={t.mockupLabel}>
+      <div className={styles.question} aria-hidden="true">
+        {t.question}
+      </div>
+      <div className={styles.tools} aria-hidden="true">
+        <div className={styles.tool}>
+          <span className={styles.toolIcon} />
+          wingman · open_person(Ana)
+        </div>
+        <div className={styles.tool}>
+          <span className={styles.toolIcon} />
+          wingman · playbook_lookup → callback 0.78
+        </div>
+      </div>
+      <div className={styles.answer} aria-hidden="true">
+        {t.answer}
+      </div>
+      <div className={styles.rating} aria-hidden="true">
+        <span className={styles.rateLabel}>{t.rate}</span>
+        <span className={styles.rateButton}>🔥</span>
+        <span className={styles.rateButton}>😐</span>
+        <span className={styles.rateButton}>🧊</span>
       </div>
     </div>
   );

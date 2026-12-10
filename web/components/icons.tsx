@@ -57,6 +57,22 @@ export function AtlasIcon() {
   );
 }
 
+export function WingmanIcon() {
+  return (
+    <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
+      <rect width="44" height="44" rx="11" fill="var(--mock-atlas-tile)" />
+      <path
+        d="M10 15 C10 12.8 11.8 11 14 11 H30 C32.2 11 34 12.8 34 15 V25 C34 27.2 32.2 29 30 29 H19 L13 34 V29 H14 C11.8 29 10 27.2 10 25 Z"
+        fill="none"
+        stroke="var(--accent)"
+        strokeWidth="1.6"
+        strokeLinejoin="round"
+      />
+      <path d="M16 23 L20 19 L23 22 L28 17" fill="none" stroke="var(--accent)" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
 const capabilityPaths: Record<CapabilityIcon, React.ReactNode> = {
   native: (
     <>

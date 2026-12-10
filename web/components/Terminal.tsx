@@ -33,8 +33,17 @@ export function Terminal({ t }: { t: Dictionary["terminal"] }) {
           bookkeeping app
         </p>
         <p>{t.atlasNote}</p>
+        <p className={`${styles.cmd} ${styles.next}`}>$ labs next</p>
+        <p>
+          wingman{" "}
+          <span className={styles.cmd}>
+            ● <Copy>{t.wingmanStatus}</Copy>
+          </span>{" "}
+          telegram ai coach
+        </p>
+        <p>{t.wingmanNote}</p>
         <p className={`${styles.cmd} ${styles.next}`}>
-          $ labs next <span className={styles.cursor} aria-hidden="true" />
+          $ <span className={styles.cursor} aria-hidden="true" />
         </p>
       </div>
     </figure>

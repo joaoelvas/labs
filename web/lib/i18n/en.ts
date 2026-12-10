@@ -30,6 +30,8 @@ export const en = {
     live: "live",
     atlasStatus: "invite only",
     atlasNote: "hosted · read-only mcp server for ai agents",
+    wingmanStatus: "in development",
+    wingmanNote: "per-person memory · learns from every outcome",
   },
   glance: {
     label: "At a glance",
@@ -65,6 +67,17 @@ export const en = {
       mockupLabel: "A chat where an AI agent answers a VAT question through Atlas's MCP server",
       question: "How much VAT do we owe this quarter, and are there any duplicate expenses?",
       answer: "Answered from your own books — read-only, nothing changed.",
+    },
+    wingman: {
+      meta: "Telegram · AI agent · in development",
+      tagline: "A dating coach that remembers, and learns what works.",
+      body: "An AI coach you text like a sharp friend. Forward a message or drop a screenshot: it knows who you mean, remembers everything about each person, and suggests the next text in your own voice — or tells you to wait. Rate each move with one tap, and its advice gets better with every outcome.",
+      chips: ["Telegram bot", "Claude · GPT · Gemini", "Postgres + pgvector memory", "Learns from outcomes"],
+      cta: "Ask about Wingman →",
+      mockupLabel: "A Telegram chat where Wingman suggests a reply and asks how it went",
+      question: "Ana replied \"haha yeah\" after two days. What now?",
+      answer: "Keep it light and pick up the climbing plan: \"so, still on for Saturday?\"",
+      rate: "How did it go?",
     },
   },
   trainingTeaser: {
