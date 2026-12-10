@@ -29,7 +29,7 @@ export const en = {
     title: "~/venley-labs — shipped",
     live: "live",
     atlasStatus: "invite only",
-    atlasNote: "mcp server for ai agents · books stay local",
+    atlasNote: "hosted · read-only mcp server for ai agents",
   },
   glance: {
     label: "At a glance",
@@ -59,12 +59,12 @@ export const en = {
     atlas: {
       meta: "Bookkeeping app · MCP server · invite only",
       tagline: "Ask your accounting data anything.",
-      body: "A bookkeeping app for a company's invoices, expenses, bank movements, payroll and VAT. It comes with its own MCP server, so AI agents like Claude can read the books and answer plain-language questions — and the books never leave the machine.",
-      chips: ["Bookkeeping", "Local-first", "MCP server", "VAT · month close · duplicates"],
+      body: "A bookkeeping app for a company's invoices, expenses, bank movements, payroll and VAT. It runs in the cloud behind sign-in and comes with its own read-only MCP server, so AI agents like Claude can answer plain-language questions about the books — without being able to change them.",
+      chips: ["Bookkeeping", "Hosted", "Read-only MCP server", "VAT · month close · duplicates"],
       cta: "Request an invite →",
       mockupLabel: "A chat where an AI agent answers a VAT question through Atlas's MCP server",
       question: "How much VAT do we owe this quarter, and are there any duplicate expenses?",
-      answer: "Answered from your own books — read locally, nothing uploaded.",
+      answer: "Answered from your own books — read-only, nothing changed.",
     },
   },
   trainingTeaser: {
