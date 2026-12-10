@@ -142,7 +142,7 @@ Components never hard-code colours. Everything goes through the CSS variables in
 - Confirm that training is delivered in Portuguese or English.
 - Confirm that Telltale is built in Swift (chip copy).
 - If Telltale isn't notarized at launch, point `site.telltale.download` at the Telltale site.
-- Atlas is described as local-first ("the books never leave the machine"). Confirm this still holds.
+- Atlas is now described as hosted, behind sign-in, with a read-only MCP server. Confirm it is still invite only, and whether the site should link to it.
 
 ---
 

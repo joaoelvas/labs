@@ -30,7 +30,7 @@ export const pt: Dictionary = {
     title: "~/venley-labs — shipped",
     live: "live",
     atlasStatus: "por convite",
-    atlasNote: "servidor mcp para agentes de ia · a contabilidade fica local",
+    atlasNote: "na cloud · servidor mcp só de leitura para agentes de ia",
   },
   glance: {
     label: "Em resumo",
@@ -60,12 +60,12 @@ export const pt: Dictionary = {
     atlas: {
       meta: "App de contabilidade · servidor MCP · por convite",
       tagline: "Pergunte o que quiser aos seus dados contabilísticos.",
-      body: "Uma app de contabilidade para as faturas, despesas, movimentos bancários, salários e IVA de uma empresa. Inclui o seu próprio servidor MCP, para que agentes de IA como o Claude possam ler a contabilidade e responder a perguntas em linguagem simples — e a contabilidade nunca sai da máquina.",
-      chips: ["Contabilidade", "Local-first", "Servidor MCP", "IVA · fecho do mês · duplicados"],
+      body: "Uma app de contabilidade para as faturas, despesas, movimentos bancários, salários e IVA de uma empresa. Corre na cloud, com acesso por conta, e inclui o seu próprio servidor MCP só de leitura, para que agentes de IA como o Claude possam responder a perguntas em linguagem simples sobre a contabilidade — sem a poderem alterar.",
+      chips: ["Contabilidade", "Na cloud", "Servidor MCP só de leitura", "IVA · fecho do mês · duplicados"],
       cta: "Pedir um convite →",
       mockupLabel: "Uma conversa em que um agente de IA responde a uma pergunta sobre IVA através do servidor MCP do Atlas",
       question: "Quanto IVA devemos este trimestre, e há despesas duplicadas?",
-      answer: "Respondido a partir da sua própria contabilidade — lido localmente, nada enviado.",
+      answer: "Respondido a partir da sua própria contabilidade — só leitura, nada alterado.",
     },
   },
   trainingTeaser: {
