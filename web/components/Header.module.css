@@ -1,4 +1,5 @@
 .header {
+  position: relative;
   border-bottom: 1px solid var(--ink-800);
   background: var(--header-bg);
 }
@@ -23,6 +24,7 @@
 }
 
 .wordmark {
+  white-space: nowrap;
   font-family: var(--font-body);
   font-weight: 500;
   font-size: 16px;
@@ -72,32 +74,117 @@
   color: var(--text);
 }
 
-.ctaShort {
+.mobile {
   display: none;
 }
 
-.cta:hover {
-  background: var(--accent);
-  color: var(--text-dark);
+/* Phones: brand, language and a menu button on one row; links open below. */
+@media (max-width: 1023px) {
+  .inner {
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+
+  .brand {
+    gap: 10px;
+  }
+
+  .wordmark {
+    font-size: 15px;
+    letter-spacing: 0.24em;
+  }
+
+  .mobile .lang {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .mobile {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .menu {
+    position: static;
+  }
+
+  .menuButton {
+    list-style: none;
+    cursor: pointer;
+    min-height: var(--touch);
+    padding: 11px 18px;
+    display: inline-flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 15px;
+    border: 1px solid var(--accent);
+    border-radius: var(--r-pill);
+    color: var(--text);
+  }
+
+  .menuButton::-webkit-details-marker {
+    display: none;
+  }
+
+  .menu[open] .menuButton {
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+
+  .menuButton:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  /* The panel spans the header's full width, under the top row. */
+  .menuPanel {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    z-index: 10;
+    padding: 8px var(--gutter) 20px;
+    display: flex;
+    flex-direction: column;
+    background: var(--ink-950);
+    border-bottom: 1px solid var(--ink-800);
+    box-shadow: 0 12px 24px rgba(11, 12, 14, 0.08);
+  }
+
+  .menuPanel .link {
+    padding-left: 0;
+    font-size: 17px;
+    color: var(--text);
+    border-bottom: 1px solid var(--ink-800);
+  }
+
+  .menuPanel .cta {
+    margin: 16px 0 0;
+    justify-content: center;
+    background: var(--accent);
+    color: var(--on-accent);
+  }
 }
 
-/* Phones: in-page section links are reachable by scrolling; only links to other
-   pages stay, so the bar keeps to one tidy row. */
-@media (max-width: 640px) {
-  .link:not(.pageLink) {
-    display: none;
+/* Smallest phones (320px): tighten so brand and menu still share one row. */
+@media (max-width: 359px) {
+  .wordmark {
+    font-size: 13px;
+    letter-spacing: 0.14em;
   }
 
-  .cta {
-    margin-left: 0;
+  .mobile .lang {
+    padding-left: 6px;
+    padding-right: 6px;
   }
 
-  /* Longer labels (PT) would wrap the CTA onto its own row. */
-  .ctaFull {
-    display: none;
-  }
-
-  .ctaShort {
-    display: inline;
+  .menuButton {
+    padding-left: 14px;
+    padding-right: 14px;
   }
 }

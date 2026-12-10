@@ -87,7 +87,7 @@ function CaseStudy({
   mirrored?: boolean;
 }) {
   return (
-    <article className={`${styles.card} ${mirrored ? styles.mirrored : ""}`}>
+    <article className={`theme-dark ${styles.card} ${mirrored ? styles.mirrored : ""}`}>
       <div className={styles.copy}>
         <div className={styles.title}>
           {icon}

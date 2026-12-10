@@ -1,50 +1,42 @@
 /*
  * Venley Labs — design tokens.
- * Mirrors design/tokens.css. The "mockup" group below is an addition: the
- * reference uses a few extra greys inside the product mockups and nav, and
- * they live here so components never carry raw hex values.
+ * The page is light; .theme-dark (below) restores the original dark palette
+ * from design/tokens.css for product cards, terminals and the Approach band.
+ * Components never carry raw hex values.
  */
 :root {
+  /* Light page, with dark product objects (see .theme-dark below).
+     Token names are semantic: --ink-* are surfaces from page (950) to
+     strongest border (600), --text-* go from strongest to faintest. */
+
   /* Surfaces */
-  --ink-950: #0b0c0e;
-  --ink-900: #121316;
-  --ink-850: #1a1c20;
-  --ink-800: #1e2024;
-  --ink-750: #23262b;
-  --ink-700: #26292e;
-  --ink-650: #2e3137;
-  --ink-600: #34373d;
+  --ink-950: #f5f2eb; /* page background (warm paper) */
+  --ink-900: #fdfcf9; /* cards */
+  --ink-850: #f0ece3;
+  --ink-800: #e4dfd4; /* header/strip borders */
+  --ink-750: #dcd6c9; /* card borders, dividers */
+  --ink-700: #ece8df; /* inner tiles */
+  --ink-650: #d2ccbe; /* chip borders */
+  --ink-600: #b9b2a3; /* outline buttons */
   --paper: #f2efe7;
 
   /* Text */
-  --text: #eceae4;
-  --text-strong: #ffffff;
-  --text-nav: #b4b7bd;
-  --text-soft: #c4c7cc;
-  --text-muted: #a3a7ae;
-  --text-faint: #8c9097;
-  --text-dark: #0b0c0e;
-  --text-dark-muted: #474a50;
-  --label-dark: #55585e;
+  --text: #0b0c0e;
+  --text-strong: #000000;
+  --text-nav: #474a50;
+  --text-soft: #34373d;
+  --text-muted: #4c4f55; /* body/lead on paper (passes 4.5:1) */
+  --text-faint: #65686e; /* mono captions, meta (passes 4.5:1) */
 
   /* Accent & brand */
-  --accent: #eceae4;
-  --gold: #c9a646; /* Venley star mark ONLY */
+  --accent: #0b0c0e; /* UI accent: buttons, eyebrows, focus */
+  --on-accent: #f5f2eb; /* text on an accent fill */
+  --gold: #b8912f; /* Venley star mark ONLY (deeper on paper) */
   --telltale-green: #6fd69a; /* Telltale card ONLY */
 
-  /* Mockup surfaces (product illustrations only) */
-  --mock-gradient-end: #0f1012;
-  --mock-dot: #3a3d43;
-  --mock-menubar: rgba(40, 42, 47, 0.9);
-  --mock-menubar-text: #dadce0;
-  --mock-dropdown: rgba(30, 32, 36, 0.96);
-  --mock-track: #33363c;
-  --mock-reply: #1c1e22;
-  --mock-telltale-tile: #1c2a22;
-  --mock-atlas-tile: #22252a;
-  --header-bg: rgba(11, 12, 14, 0.85);
-  --strip-bg: rgba(18, 19, 22, 0.7);
-  --grid-line: rgba(255, 255, 255, 0.035);
+  --header-bg: rgba(245, 242, 235, 0.88);
+  --strip-bg: rgba(253, 252, 249, 0.7);
+  --grid-line: rgba(11, 12, 14, 0.045);
 
   /* Type */
   --font-display: var(--font-inter-tight), system-ui, sans-serif;
@@ -77,6 +69,44 @@
   --r-panel: 16px;
   --r-tile: 9px;
   --r-pill: 999px;
+}
+
+/* Dark scope: product cards, the terminal and the Approach band. These are the
+   "objects on the desk"; the page around them is light. */
+.theme-dark {
+  --ink-950: #0b0c0e;
+  --ink-900: #121316;
+  --ink-850: #1a1c20;
+  --ink-800: #1e2024;
+  --ink-750: #23262b;
+  --ink-700: #26292e;
+  --ink-650: #2e3137;
+  --ink-600: #34373d;
+
+  --text: #eceae4;
+  --text-strong: #ffffff;
+  --text-nav: #b4b7bd;
+  --text-soft: #c4c7cc;
+  --text-muted: #a3a7ae;
+  --text-faint: #8c9097;
+
+  --accent: #eceae4;
+  --on-accent: #0b0c0e;
+  --gold: #c9a646;
+  --grid-line: rgba(255, 255, 255, 0.035);
+
+  /* Mockup surfaces (product illustrations only) */
+  --mock-gradient-end: #0f1012;
+  --mock-dot: #3a3d43;
+  --mock-menubar: rgba(40, 42, 47, 0.9);
+  --mock-menubar-text: #dadce0;
+  --mock-dropdown: rgba(30, 32, 36, 0.96);
+  --mock-track: #33363c;
+  --mock-reply: #1c1e22;
+  --mock-telltale-tile: #1c2a22;
+  --mock-atlas-tile: #22252a;
+
+  color: var(--text);
 }
 
 *,

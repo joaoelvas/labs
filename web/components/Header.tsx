@@ -7,6 +7,31 @@ export function Header({ t, locale, page }: { t: Dictionary["header"]; locale: L
   const other = otherLocale(locale);
   // On the home page, section links stay in-page; elsewhere they jump back to home.
   const section = (id: string) => (page === "home" ? `#${id}` : `${home}#${id}`);
+  const links = (
+    <>
+      <a href={section("work")} className={styles.link}>
+        {t.nav.work}
+      </a>
+      <a
+        href={paths.training[locale]}
+        className={styles.link}
+        aria-current={page === "training" ? "page" : undefined}
+      >
+        {t.nav.training}
+      </a>
+      <a href={section("capabilities")} className={styles.link}>
+        {t.nav.capabilities}
+      </a>
+      <a href={section("approach")} className={styles.link}>
+        {t.nav.approach}
+      </a>
+    </>
+  );
+  const lang = (
+    <a href={paths[page][other]} hrefLang={other} lang={other} className={styles.lang} aria-label={t.switchLabel}>
+      {t.switchShort}
+    </a>
+  );
   return (
     <header className={styles.header}>
       <div className={`container ${styles.inner}`}>
@@ -15,30 +40,25 @@ export function Header({ t, locale, page }: { t: Dictionary["header"]; locale: L
           <span className={styles.wordmark}>Venley Labs</span>
         </a>
         <nav aria-label={t.navLabel} className={styles.nav}>
-          <a href={section("work")} className={styles.link}>
-            {t.nav.work}
-          </a>
-          <a
-            href={paths.training[locale]}
-            className={`${styles.link} ${styles.pageLink}`}
-            aria-current={page === "training" ? "page" : undefined}
-          >
-            {t.nav.training}
-          </a>
-          <a href={section("capabilities")} className={styles.link}>
-            {t.nav.capabilities}
-          </a>
-          <a href={section("approach")} className={styles.link}>
-            {t.nav.approach}
-          </a>
-          <a href={paths[page][other]} hrefLang={other} lang={other} className={styles.lang} aria-label={t.switchLabel}>
-            {t.switchShort}
-          </a>
+          {links}
+          {lang}
           <a href="#contact" className={styles.cta}>
-            <span className={styles.ctaFull}>{t.cta}</span>
-            <span className={styles.ctaShort}>{t.ctaShort}</span>
+            {t.cta}
           </a>
         </nav>
+        {/* Phones: one row (brand, language, menu); the links open below it. No JS needed. */}
+        <div className={styles.mobile}>
+          {lang}
+          <details className={styles.menu}>
+            <summary className={styles.menuButton}>{t.menu}</summary>
+            <nav aria-label={t.navLabel} className={styles.menuPanel}>
+              {links}
+              <a href="#contact" className={styles.cta}>
+                {t.cta}
+              </a>
+            </nav>
+          </details>
+        </div>
       </div>
     </header>
   );

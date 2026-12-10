@@ -1,7 +1,6 @@
-/* The one intentionally light band on the page. */
+/* The one dark band on the light page, for contrast. */
 .band {
-  background: var(--paper);
-  color: var(--text-dark);
+  background: var(--ink-950);
 }
 
 .inner {
@@ -39,7 +38,7 @@
 .number {
   font-family: var(--font-mono);
   font-size: var(--fs-mono);
-  color: var(--label-dark);
+  color: var(--text-faint);
 }
 
 .title {
@@ -50,7 +49,7 @@
 }
 
 .body {
-  color: var(--text-dark-muted);
+  color: var(--text-muted);
 }
 
 @media (max-width: 640px) {

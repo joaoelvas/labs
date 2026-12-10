@@ -21,7 +21,7 @@ export function TrainingHero({ t, terminal }: { t: T["hero"]; terminal: T["termi
           </Button>
         </div>
       </div>
-      <figure className={styles.terminal} aria-label={terminal.label}>
+      <figure className={`theme-dark ${styles.terminal}`} aria-label={terminal.label}>
         <div className={styles.bar} aria-hidden="true">
           <span className={styles.dot} />
           <span className={styles.dot} />

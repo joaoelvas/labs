@@ -37,14 +37,14 @@ The whole site is one page, `/`, with anchor navigation.
    - **Telltale**: copy and chips on the left; on the right, a mockup of the macOS menu bar plus a 2×3 module-tile dropdown. Buttons go to the real download and site.
    - **Atlas**: the layout is mirrored. A chat mockup showing a question, the MCP tool calls, and the answer.
 5. **Capabilities** (`#capabilities`): four columns. Each has an icon, a title, a description, and a "Proven in → …" line.
-6. **Approach** (`#approach`): a **light band** (`--paper` background) for contrast, with three numbered principles.
+6. **Approach** (`#approach`): a **dark band** for contrast, with three numbered principles.
 7. **Contact** (`#contact`): a centred star mark, a big headline, and an email button.
 8. **Footer**: small star, "Venley Labs is part of Venley Star, Lda · Portugal", and the copyright.
 
 ## Visual rules
 
-- **Dark theme only.** The background is `--ink-950` with a faint 72px grid made of two linear gradients (see `tokens.css` → `.grid-bg`). There's no light-mode toggle, but the Approach band is intentionally light.
-- **Monochrome UI.** The accent is off-white (`--accent`). **Gold (`--gold`) is used ONLY on the Venley star mark**, because it's the parent-brand logo colour. Don't spread gold to buttons or labels. Joao explicitly rejected a yellow/gold accent.
+- **Light page, dark objects** (changed 10 Dec 2026, Joao's call: the all-dark page read as "for engineers" to business buyers). The page background is warm paper with a faint 72px grid. Product cards, terminals and the Approach band stay dark (`.theme-dark` scope in `web/app/globals.css`), so they stand out like objects on a desk. `web/app/globals.css` is now the source of truth for colour values; `tokens.css` here holds the original dark palette, which lives on as the `.theme-dark` scope.
+- **Monochrome UI.** The accent is near-black on the light page and off-white inside dark scopes (`--accent`). **Gold (`--gold`) is used ONLY on the Venley star mark**, because it's the parent-brand logo colour. Don't spread gold to buttons or labels. Joao explicitly rejected a yellow/gold accent.
 - **Green (`--telltale-green`) is used only inside the Telltale card**, because it's that app's own icon colour.
 - Fonts: **Inter Tight** for display (600, negative tracking), **Inter** for body, **JetBrains Mono** for eyebrows, chips and terminal text. All come from Google Fonts. Self-host them via `next/font` in production.
 - Radii: cards 24px, inner panels 14–16px, buttons and chips fully round (999px).

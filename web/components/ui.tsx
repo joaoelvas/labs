@@ -22,14 +22,12 @@ export function Copy({ children }: { children: string }) {
 
 export function Eyebrow({
   children,
-  tone = "dark",
   className,
 }: {
   children: string;
-  tone?: "dark" | "light";
   className?: string;
 }) {
-  const cls = [styles.eyebrow, tone === "light" ? styles.eyebrowOnPaper : "", className].filter(Boolean).join(" ");
+  const cls = [styles.eyebrow, className].filter(Boolean).join(" ");
   return <p className={cls}>{children}</p>;
 }
 

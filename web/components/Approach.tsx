@@ -7,12 +7,12 @@ type Props = {
   id?: string;
 };
 
-/** Light "paper" band with numbered principles or steps. */
+/** Dark band with numbered principles or steps. */
 export function Approach({ t, id = "approach" }: Props) {
   return (
-    <section id={id} className={styles.band}>
+    <section id={id} className={`theme-dark ${styles.band}`}>
       <div className={`container ${styles.inner}`}>
-        <Eyebrow tone="light">{t.eyebrow}</Eyebrow>
+        <Eyebrow>{t.eyebrow}</Eyebrow>
         <h2 className={styles.heading}>{t.title}</h2>
         <ol className={styles.list}>
           {t.items.map((item, i) => (

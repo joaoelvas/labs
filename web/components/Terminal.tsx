@@ -11,7 +11,7 @@ const TELLTALE = {
 
 export function Terminal({ t }: { t: Dictionary["terminal"] }) {
   return (
-    <figure className={styles.terminal} aria-label={t.label}>
+    <figure className={`theme-dark ${styles.terminal}`} aria-label={t.label}>
       <div className={styles.bar} aria-hidden="true">
         <span className={styles.dot} />
         <span className={styles.dot} />

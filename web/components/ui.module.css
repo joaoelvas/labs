@@ -15,10 +15,6 @@
   margin-bottom: 14px;
 }
 
-.eyebrowOnPaper {
-  color: var(--label-dark);
-}
-
 .button {
   display: inline-flex;
   align-items: center;
@@ -41,12 +37,12 @@
 
 .primary {
   background: var(--accent);
-  color: var(--text-dark);
+  color: var(--on-accent);
 }
 
 .primary:hover {
   background: var(--text-strong);
-  color: var(--text-dark);
+  color: var(--on-accent);
 }
 
 .secondary {
