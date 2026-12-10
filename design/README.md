@@ -83,8 +83,8 @@ Do not add stats, testimonials, client logos or team photos that Joao hasn't sup
 
 ## Done when
 
-- [ ] It matches `reference/index.html` at 1440px and stays clean at 390px.
-- [ ] All colours, fonts and spacing come from tokens, with no stray hex values in components.
-- [ ] EN and PT both work. PT copy can be a first pass, marked for Joao's review.
-- [ ] It scores 95+ for Lighthouse accessibility and performance.
-- [ ] Every open placeholder is either filled by Joao or still clearly visible, never silently guessed.
+- [x] It matches `reference/index.html` at 1440px and stays clean at 390px. The layout follows the reference. The AI-training band and the AI-first copy were added on purpose after the handoff. At 390px no page scrolls sideways and every link and button is at least 44px.
+- [x] All colours, fonts and spacing come from tokens, with no stray hex values in components.
+- [x] EN and PT both work. PT copy can be a first pass, marked for Joao's review.
+- [ ] It scores 95+ for Lighthouse accessibility and performance. Accessibility, best practices and SEO score 100 on all four pages. Performance scores 99 on desktop but 93–97 on mobile (simulated slow 4G, gzip on). The mobile LCP is the hero paragraph at about 2.7s, held back by hydrating about 120 KB of gzipped Next.js runtime that these static pages don't use. Inlining the CSS (`experimental.inlineCss`) didn't move LCP, so it wasn't kept. Checked 10 Dec 2026.
+- [x] Every open placeholder is either filled by Joao or still clearly visible, never silently guessed.
