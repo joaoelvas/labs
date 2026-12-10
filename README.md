@@ -4,9 +4,9 @@
 
 # Venley Labs
 
-**AI that earns its place in your company.**
+**AI that earns its place.**
 
-The website of Venley Labs, the AI & software studio of Venley Star, Lda (Portugal).<br>
+The website of Venley Labs, the AI studio of Venley Star, Lda (Portugal).<br>
 AI training for teams, AI and MCP integrations, and our own shipped products: Telltale and Atlas.
 
 [venleylabs.com](https://venleylabs.com) · [geral@venleystar.com](mailto:geral@venleystar.com)

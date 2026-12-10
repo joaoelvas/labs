@@ -5,9 +5,9 @@ import type { Dictionary } from "./en";
 
 export const pt: Dictionary = {
   meta: {
-    title: "Venley Labs — Estúdio de IA e software",
+    title: "Venley Labs — Estúdio de IA",
     description:
-      "A Venley Labs ajuda empresas a pôr a IA a trabalhar: formação prática em IA para equipas, integrações de IA e MCP, e o software à volta delas — provado nos nossos próprios produtos, Telltale e Atlas.",
+      "A Venley Labs é um estúdio de IA. Criamos os nossos próprios produtos de IA, como o Wingman, um coach de encontros com IA, e ajudamos empresas a pôr a IA a trabalhar com formação, integrações MCP e software.",
   },
   header: {
     homeLabel: "Venley Labs — início",
@@ -19,9 +19,9 @@ export const pt: Dictionary = {
     switchShort: "EN",
   },
   hero: {
-    eyebrow: "Estúdio de IA e software · uma empresa Venley Star",
-    title: "IA que merece o seu lugar na sua empresa.",
-    lead: "Ajudamos empresas a pôr a IA a trabalhar — formamos a sua equipa, ligamos agentes de IA aos seus sistemas e construímos o software à volta deles. E lançamos os nossos próprios produtos preparados para IA, porque a melhor prova é software que as pessoas usam de verdade.",
+    eyebrow: "Estúdio de IA · uma empresa Venley Star",
+    title: "IA que merece o seu lugar.",
+    lead: "Criamos os nossos próprios produtos de IA, para pessoas e para empresas, e ajudamos empresas a pôr a IA a trabalhar: formamos equipas, ligamos agentes de IA aos seus sistemas e construímos o software à volta deles. A melhor prova é software que as pessoas usam de verdade.",
     ctaPrimary: "Ver o nosso trabalho",
     ctaSecondary: "Fale connosco",
   },
@@ -70,8 +70,8 @@ export const pt: Dictionary = {
       answer: "Respondido a partir da sua própria contabilidade — só leitura, nada alterado.",
     },
     wingman: {
-      meta: "Telegram · agente de IA · em desenvolvimento",
-      tagline: "Um coach de encontros que se lembra de tudo, e aprende o que resulta.",
+      meta: "Telegram · coach de encontros com IA · em desenvolvimento",
+      tagline: "Um coach de encontros com IA, que se lembra de tudo e aprende o que resulta.",
       body: "Um coach de IA com quem fala como com um bom amigo. Reencaminhe uma mensagem ou envie uma captura de ecrã: sabe de quem está a falar, lembra-se de tudo sobre cada pessoa e sugere a próxima mensagem com a sua voz — ou diz-lhe para esperar. Avalie cada jogada com um toque, e os conselhos melhoram a cada resultado.",
       chips: ["Bot de Telegram", "Claude · GPT · Gemini", "Memória em Postgres + pgvector", "Aprende com os resultados"],
       cta: "Saber mais sobre o Wingman →",

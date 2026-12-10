@@ -39,7 +39,7 @@ export function Terminal({ t }: { t: Dictionary["terminal"] }) {
           <span className={styles.cmd}>
             ● <Copy>{t.wingmanStatus}</Copy>
           </span>{" "}
-          telegram ai coach
+          ai dating coach
         </p>
         <p>{t.wingmanNote}</p>
         <p className={`${styles.cmd} ${styles.next}`}>

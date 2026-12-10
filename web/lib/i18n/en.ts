@@ -4,9 +4,9 @@
 
 export const en = {
   meta: {
-    title: "Venley Labs — AI & software studio",
+    title: "Venley Labs — AI studio",
     description:
-      "Venley Labs helps companies put AI to work: hands-on AI training for teams, AI and MCP integrations, and the software around them — proven in our own products, Telltale and Atlas.",
+      "Venley Labs is an AI studio. We build our own AI products, like Wingman, an AI dating coach, and help companies put AI to work with training, MCP integrations and software.",
   },
   header: {
     homeLabel: "Venley Labs — home",
@@ -18,9 +18,9 @@ export const en = {
     switchShort: "PT",
   },
   hero: {
-    eyebrow: "AI & software studio · a Venley Star company",
-    title: "AI that earns its place in your company.",
-    lead: "We help companies put AI to work — training your team, connecting AI agents to your systems, and building the software around them. And we ship our own AI-ready products, because the best proof is software people actually run.",
+    eyebrow: "AI studio · a Venley Star company",
+    title: "AI that earns its place.",
+    lead: "We build AI products of our own, for people and for businesses, and help companies put AI to work: training teams, connecting AI agents to their systems, and building the software around them. The best proof is software people actually run.",
     ctaPrimary: "See our work",
     ctaSecondary: "Talk to us",
   },
@@ -69,8 +69,8 @@ export const en = {
       answer: "Answered from your own books — read-only, nothing changed.",
     },
     wingman: {
-      meta: "Telegram · AI agent · in development",
-      tagline: "A dating coach that remembers, and learns what works.",
+      meta: "Telegram · AI dating coach · in development",
+      tagline: "An AI dating coach that remembers, and learns what works.",
       body: "An AI coach you text like a sharp friend. Forward a message or drop a screenshot: it knows who you mean, remembers everything about each person, and suggests the next text in your own voice — or tells you to wait. Rate each move with one tap, and its advice gets better with every outcome.",
       chips: ["Telegram bot", "Claude · GPT · Gemini", "Postgres + pgvector memory", "Learns from outcomes"],
       cta: "Ask about Wingman →",
