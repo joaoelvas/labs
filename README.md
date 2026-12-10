@@ -53,6 +53,9 @@ npm run dev       # → http://localhost:3000
 | `npm run dev` | Local dev server with hot reload |
 | `npm run build` | Static export to `web/out/`, ready for any static host |
 | `npm run lint` | ESLint (Next.js config) |
+| `npm run typecheck` | TypeScript, no emit |
+
+GitHub Actions (`.github/workflows/web-ci.yml`) runs lint, type check and build on every pull request and push to `main` that touches `web/`.
 
 > [!NOTE]
 > The site uses `output: "export"`, so there's no Next.js server in production: `web/out/` can be served by any static host.
