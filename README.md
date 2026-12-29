@@ -60,6 +60,24 @@ GitHub Actions (`.github/workflows/web-ci.yml`) runs lint, type check and build 
 > [!NOTE]
 > The site uses `output: "export"`, so there's no Next.js server in production: `web/out/` can be served by any static host.
 
+## Deploying (Railway)
+
+The site can run on Railway as a static **Website** service, which is free on every plan (a container service is billed for what it uses). With the GitHub repo connected, Railway builds it on every push to `main`. Service settings:
+
+| Setting | Value |
+|---|---|
+| Source | `joaoelvas/labs`, branch `main` |
+| Root directory | `/web` |
+| Website type | Static site |
+| Build command | `npm run build` |
+| Output directory | `out` |
+| Fallback file | `none` (unknown paths get `404.html`) |
+| Watch paths | `/web/**` |
+
+`web/public/_headers` holds the security headers and the immutable cache for `/_next/static/`. Keep it in step with `web/deploy/nginx.conf` while the Raspberry Pi is still in use.
+
+Use `venleylabs.com` as the custom domain, and redirect `www` to it in Cloudflare.
+
 ## Deploying (Raspberry Pi)
 
 The site runs on the Raspberry Pi `raspi` (user `joaoelvas`), next to the Telltale site, and is deployed from your own machine:
@@ -95,6 +113,7 @@ labs/
     │   └── sitemap.ts · robots.ts · icon.svg
     ├── components/         One component and CSS module per section
     ├── deploy/             Raspberry Pi: deploy.sh (build here, upload, switch release), nginx.conf
+    ├── public/_headers     response headers on Railway
     └── lib/
         ├── i18n/en.ts · pt.ts all page copy, typed
         ├── site.ts            domain, email, product links
