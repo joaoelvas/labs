@@ -62,38 +62,20 @@ GitHub Actions (`.github/workflows/web-ci.yml`) runs lint, type check and build 
 
 ## Deploying (Railway)
 
-The site can run on Railway as a static **Website** service, which is free on every plan (a container service is billed for what it uses). With the GitHub repo connected, Railway builds it on every push to `main`. Service settings:
+The site runs on Railway as a static **Website** service (project `venley-labs`, service `web`), which is free on every plan. Every push to `main` that changes `web/` builds and deploys it. Service settings:
 
 | Setting | Value |
 |---|---|
 | Source | `joaoelvas/labs`, branch `main` |
 | Root directory | `/web` |
-| Website type | Static site |
 | Build command | `npm run build` |
-| Output directory | `out` |
-| Fallback file | `none` (unknown paths get `404.html`) |
 | Watch paths | `/web/**` |
 
-`web/public/_headers` holds the security headers and the immutable cache for `/_next/static/`. Keep it in step with `web/deploy/nginx.conf` while the Raspberry Pi is still in use.
+Railway detects the static export by itself: it serves `out/`, and unknown paths get `404.html`.
 
-Use `venleylabs.com` as the custom domain, and redirect `www` to it in Cloudflare.
+`web/public/_headers` holds the security headers and the immutable cache for `/_next/static/`.
 
-## Deploying (Raspberry Pi)
-
-The site runs on the Raspberry Pi `raspi` (user `joaoelvas`), next to the Telltale site, and is deployed from your own machine:
-
-```bash
-cd web
-npm run deploy
-```
-
-`deploy/deploy.sh` builds the static export locally, then uploads `out/` over SSH to `/opt/venleylabs-web/releases/<sha>-<time>` on the Pi. It starts from a hard-linked copy of the live release, so only changed files are sent. It points `/opt/venleylabs-web/current` at the new release and checks `/` and `/pt/`; if either fails it switches back to the previous release. The last three releases are kept. The SSH target defaults to `joaoelvas@raspi` over Tailscale, so it works from any network; set `PI_HOST` to override it. A release built from uncommitted changes is named `<sha>-dirty-<time>`.
-
-nginx serves `current` on `127.0.0.1:3001` (port 3000 is the Telltale site). Its config is `deploy/nginx.conf`, with the security headers and the immutable cache for `/_next/static/`. `deploy.sh` installs it as `/etc/nginx/sites-available/venleylabs` and reloads nginx whenever it changes, keeping the old config if `nginx -t` rejects the new one.
-
-`venleylabs.com` and `www.venleylabs.com` are CNAMEs to the Cloudflare Tunnel `telltale-web` (proxied by Cloudflare), whose `/etc/cloudflared/config.yml` sends them to port 3001, so no router ports are open.
-
-Logs: `/var/log/nginx/access.log` and `error.log`. Tunnel: `systemctl status cloudflared`.
+`venleylabs.com` is the service's custom domain, with its DNS in Cloudflare. `www` should redirect to it with a Cloudflare redirect rule.
 
 ## Repository layout
 
@@ -112,7 +94,6 @@ labs/
     │   ├── globals.css        design tokens and base styles
     │   └── sitemap.ts · robots.ts · icon.svg
     ├── components/         One component and CSS module per section
-    ├── deploy/             Raspberry Pi: deploy.sh (build here, upload, switch release), nginx.conf
     ├── public/_headers     response headers on Railway
     └── lib/
         ├── i18n/en.ts · pt.ts all page copy, typed

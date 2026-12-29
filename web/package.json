@@ -6,8 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "lint": "eslint",
-    "typecheck": "tsc --noEmit",
-    "deploy": "./deploy/deploy.sh"
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "next": "16.4.6",
